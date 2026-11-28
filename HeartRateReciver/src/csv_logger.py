@@ -2,7 +2,7 @@ import csv
 import os
 import datetime
 
-CSV_LOG_DIR = os.path.join(os.path.dirname(__file__), 'logs')
+CSV_LOG_DIR = os.getenv("CSV_LOG_DIR", os.path.join(os.path.dirname(__file__), 'logs'))
 
 class CSVLogger:
 

@@ -1,7 +1,9 @@
+import os
+
 from pythonosc.udp_client import SimpleUDPClient
 
-OSC_IP = "127.0.0.1"
-OCS_PORT = 9000
+OSC_IP = os.getenv("OSC_IP", "127.0.0.1")
+OCS_PORT = int(os.getenv("OSC_PORT", 9000))
 
 class HeartRateOSCSender:
 

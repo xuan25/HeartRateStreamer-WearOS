@@ -4,10 +4,10 @@ import json
 import logging
 import socket
 
-SERVER_PORT = 9025
+SERVER_PORT = int(os.getenv("SERVER_PORT", 9025))
 
-LOG_CSV = False
-START_VISUALIZATION = False
+LOG_CSV = os.getenv("LOG_CSV", "False").lower() in ["true", "1", "yes"]
+START_VISUALIZATION = os.getenv("START_VISUALIZATION", "False").lower() in ["true", "1", "yes"]
 
 CURRENT_USER = os.getenv("USER", "default_user")
 METRIC_TARGET = os.getenv("METRIC_TARGET", CURRENT_USER)
