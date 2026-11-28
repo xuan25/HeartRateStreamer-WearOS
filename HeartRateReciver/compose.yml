@@ -1,0 +1,16 @@
+name: heart-rate-receiver
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - 9025:9025
+    restart: always
+    # environment:
+    #   - OSC_IP=127.0.0.1
+    #   - OSC_PORT=9000
+    #   - SERVER_PORT=9025
+    #   - LOG_CSV=false
+    #   - START_VISUALIZATION=false
+    #   - CSV_LOG_DIR=/logs
